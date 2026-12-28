@@ -1,0 +1,47 @@
+﻿commit d5cec70daba32279dbfe7b88360be5d76fe855d7
+Author: letienduc <tienducle86@gmail.com>
+Date:   Mon Dec 28 10:03:11 2026 +0700
+
+    docs: add initial red npm test output
+
+ test-red-output.txt | 41 +++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 41 insertions(+)
+
+commit 0da596ec186390a15191cb6908fa1b85d4f2d403
+Author: letienduc <tienducle86@gmail.com>
+Date:   Mon Dec 28 09:34:04 2026 +0700
+
+    test: remove conflicting new-request test per criteria.md (2026-12-07)
+
+ tests/new-request.test.js | 13 -------------
+ 1 file changed, 13 deletions(-)
+
+commit 2f2733dd2a65d626b17b6e933aa14482953e54f7
+Author: letienduc <tienducle86@gmail.com>
+Date:   Mon Dec 28 09:27:11 2026 +0700
+
+    chore: snapshot ban nhan duoc
+
+ .gitignore                   |    3 +
+ AGENTS.md                    |   14 +
+ docs/chat-note.md            |    5 +
+ docs/criteria.md             |    5 +
+ docs/specs/weekly-booking.md |  115 +++
+ index.html                   |   12 +
+ package-lock.json            | 1792 ++++++++++++++++++++++++++++++++++++++++++
+ package.json                 |   17 +
+ server/db.js                 |   31 +
+ server/index.js              |  232 ++++++
+ src/App.jsx                  |   51 ++
+ src/BookingForm.jsx          |  243 ++++++
+ src/DateField.jsx            |   31 +
+ src/MyBookingsView.jsx       |  160 ++++
+ src/RoomsView.jsx            |   88 +++
+ src/date.js                  |   19 +
+ src/main.jsx                 |    5 +
+ src/styles.css               |  428 ++++++++++
+ tests/booking-basics.test.js |   59 ++
+ tests/new-request.test.js    |   13 +
+ tests/support/app-server.js  |   67 ++
+ vite.config.js               |    4 +
+ 22 files changed, 3394 insertions(+)
